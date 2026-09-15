@@ -39,7 +39,6 @@
   #url-preprint: https://doi.org/10.1101/2023.07.07.548167
   url-repo: https://github.com/vsudbrack/SweepsUnderLimitedDispersal
   doc: "/assets/publications/SudbrackMullon2024.pdf"
-  latest: "yes"
 
 - 2024leish:
   title: "Bayesian spatio-temporal modeling to assess the effect of land-use changes on the incidence of Cutaneous Leishmaniasis in the Brazilian Amazon"
@@ -68,4 +67,14 @@
   #url-preprint: https://www.biorxiv.org/content/10.1101/2025.07.04.663195
   url-repo: https://github.com/vsudbrack/SexAllocationInMetapopulations
   url-closed: https://doi.org/10.1093/evolut/qpag109
+
+- 2026sexAllocation:
+  title: "The effects of supergene evolution on the structure and stability of the G-matrix"
+  author: Vitor Sudbrack and Charles Mullon
+  journal: BioRxiv (preprint)
+  year: 2026
+  url-preprint: https://www.biorxiv.org/content/10.64898/2026.09.07.749873v1
+  url-repo: https://github.com/vsudbrack/SupergenesGmatrix
+  latest: "yes"
+
 
