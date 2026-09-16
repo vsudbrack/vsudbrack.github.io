@@ -37,28 +37,33 @@ interests:
   - Evolutionary Ecology
 
 teaching: 
+  - name: Modeling in Evolutionary Ecology and Epidemiology 
+    level: MSc
+    uni: U. Vienna
+    after: "Since 2026"
+    comment: Co-lecturing with Sara Aceituno and Jitka Polechová
+    url: https://ufind.univie.ac.at/en/course.html?lv=250154&semester=2026W
   - name: Modelling for Evolutionary Biology 
     level: Summer School
-    uni: UNIL
-    after: "Since 2025"
-    prof: Prof. Charles Mullon
+    uni: U. Lausanne
+    after: "2025 - 2026"
+    comment: Assisting Charles Mullon
     url: https://lab-mullon.github.io/MEB
-  - name: Sex, Ageing and Foraging Theory 
-    level: MSc
-    uni: UNIL
-    after: "2022 - 2024"
-    prof: Prof. Charles Mullon
   - name: Genes, Populations and Evolution
     level: MSc
-    uni: UNIL
+    uni: U. Lausanne
     after: "2021 - 2025"
-    prof: Prof. Laurent Lehmann
+    comment: Assisting Laurent Lehmann
   - name: Génétique des Populations
     level: BSc
-    uni: UNIL
+    uni: U. Lausanne
     after: "2021 - 2025"
-    prof: Prof. Jerôme Goudet
-
+    comment: Assisting Jerôme Goudet
+  - name: Sex, Ageing and Foraging Theory 
+    level: MSc
+    uni: U. Lausanne
+    after: "2022 - 2024"
+    comment: Assisting Charles Mullon
 
 social:
   email:  "vitorsudbrack@gmail.com"

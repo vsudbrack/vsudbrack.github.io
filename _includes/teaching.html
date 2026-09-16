@@ -5,7 +5,7 @@
     <p class="date" style="margin: 3px; text-indent: 0">{{ course.after }}</p>
     <p class="description" style="margin: 3px; text-indent: 0">{% if course.url %}<a href="{{ course.url }}" target="_blank">{{ course.name }}</a> {% else %} {{ course.name }} {% endif %}</p>
     <p style="margin: 3px; text-indent: 0; font-size: 0.8rem;">{{ course.level }}, {{ course.uni }}</p>
-    <h8  style="margin: 3px;">Assisting {{ course.prof }}</h8>
+    <h8  style="margin: 3px;">{{ course.comment }}</h8>
   </li>
   {% endfor %}
 </ul>
